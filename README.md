@@ -4,6 +4,6 @@ This project started as an attempt to predict whether a stock's price will go up
 
 The app lets you pick any of the 100 stocks and see its volatility forecast compared with its normal level, its latest closing price, the expected one-month move, and a short explanation based on the most similar past setups across all 100 stocks. It uses free price data from Yahoo Finance. This is an educational project and is not financial advice.
 
-**Try the app:** [link to app]
+**Try the app:** [App](https://stockvolatilityforecasting.streamlit.app/)
 
-**View the code:** [link to code]
+**View the code:** [vol_pooled.py](https://github.com/angaddc/stock_volatility_forecast/)
